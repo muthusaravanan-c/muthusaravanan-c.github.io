@@ -1,2 +1,2 @@
-# muthucsaravanan-c.github.io
-Professional Portfolio of Muthu Saravanan | Project &amp; Program Management | Strategic Account Management
+# muthusaravanan-c.github.io
+Professional Portfolio of Muthu Saravanan | Project & Program Management | Strategic Account Management
